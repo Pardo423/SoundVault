@@ -12,7 +12,7 @@ function Home({ onSelectArtist }) {
   // ── useState ──────────────────────────────────────────
   const [artists, setArtists]       = useState(INITIAL_ARTISTS);
   const [search, setSearch]         = useState("");
-  const [activeGenre, setActiveGenre] = useState("All");
+  const [activeGenre, setActiveGenre] = useState("Todos");
   const [isLoading, setIsLoading]   = useState(true);
   const [showForm, setShowForm]     = useState(false);
 
@@ -34,7 +34,7 @@ function Home({ onSelectArtist }) {
       artist.name.toLowerCase().includes(search.toLowerCase()) ||
       artist.genre.toLowerCase().includes(search.toLowerCase()) ||
       artist.country.toLowerCase().includes(search.toLowerCase());
-    const matchGenre = activeGenre === "All" || artist.genre === activeGenre;
+    const matchGenre = activeGenre === "Todos" || artist.genre === activeGenre;
     return matchSearch && matchGenre;
   });
 
@@ -52,7 +52,7 @@ function Home({ onSelectArtist }) {
   // Limpia los filtros activos
   const handleClearFilters = () => {
     setSearch("");
-    setActiveGenre("All");
+    setActiveGenre("Todos");
   };
 
   // ── Estilos dinámicos por tema ────────────────────────
@@ -116,7 +116,7 @@ function Home({ onSelectArtist }) {
         <div style={{ marginBottom: "20px" }}>
           <input
             type="text"
-            placeholder="🔍  Busca artistas, géneros o países..."
+            placeholder="Busca artistas, géneros o países..."
             value={search}
             onChange={(e) => setSearch(e.target.value)}
             style={{

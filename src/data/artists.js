@@ -2,24 +2,24 @@ const INITIAL_ARTISTS = [
   {
     id: 1,
     name: "Tame Impala",
-    genre: "Psychedelic Rock",
+    genre: "Rock Psicodélico",
     country: "Australia",
     emoji: "🌀",
     color: "#7c3aed",
     description:
-      "Kevin Parker's one-man psychedelic project. Known for dreamy synths, lush production and introspective lyrics.",
+      "Proyecto psicodélico de Kevin Parker. Conocido por sus sintetizadores soñadores, producción envolvente y letras introspectivas.",
     albums: ["Innerspeaker", "Lonerism", "Currents", "The Slow Rush"],
     founded: 2007,
   },
   {
     id: 2,
     name: "Billie Eilish",
-    genre: "Alt Pop",
-    country: "USA",
+    genre: "Pop Alternativo",
+    country: "Estados Unidos",
     emoji: "🖤",
     color: "#16a34a",
     description:
-      "Gen-Z icon who redefined pop music with whisper vocals, dark aesthetics and bedroom-produced hits.",
+      "Ícono de la Generación Z que redefinió el pop con voces suaves, estética oscura y éxitos producidos desde casa.",
     albums: ["When We All Fall Asleep", "Happier Than Ever", "Hit Me Hard and Soft"],
     founded: 2015,
   },
@@ -27,11 +27,11 @@ const INITIAL_ARTISTS = [
     id: 3,
     name: "Kendrick Lamar",
     genre: "Hip-Hop",
-    country: "USA",
+    country: "Estados Unidos",
     emoji: "🎤",
     color: "#b45309",
     description:
-      "Pulitzer Prize-winning rapper from Compton. Storytelling, social commentary and technical lyricism at its peak.",
+      "Rapper ganador del Premio Pulitzer originario de Compton. Destaca por su narrativa, crítica social y técnica lírica.",
     albums: ["good kid, m.A.A.d city", "To Pimp a Butterfly", "DAMN.", "Mr. Morale"],
     founded: 2003,
   },
@@ -39,35 +39,35 @@ const INITIAL_ARTISTS = [
     id: 4,
     name: "FKA Twigs",
     genre: "Art Pop / R&B",
-    country: "UK",
+    country: "Reino Unido",
     emoji: "🌹",
     color: "#be123c",
     description:
-      "Avant-garde artist merging R&B, electronic and visual art. Every project is a multimedia universe.",
+      "Artista vanguardista que mezcla R&B, música electrónica y arte visual. Cada proyecto es un universo multimedia.",
     albums: ["LP1", "M3LL155X", "Magdalene", "CAPRISONGS"],
     founded: 2012,
   },
   {
     id: 5,
     name: "Radiohead",
-    genre: "Art Rock",
-    country: "UK",
+    genre: "Rock Alternativo",
+    country: "Reino Unido",
     emoji: "📡",
     color: "#0369a1",
     description:
-      "Legendary Oxford band that reinvented rock across decades. OK Computer changed music forever.",
+      "Legendaria banda de Oxford que reinventó el rock durante décadas. OK Computer cambió la música para siempre.",
     albums: ["The Bends", "OK Computer", "Kid A", "In Rainbows", "A Moon Shaped Pool"],
     founded: 1985,
   },
   {
     id: 6,
     name: "Bad Bunny",
-    genre: "Reggaeton / Latin Trap",
+    genre: "Reggaeton / Trap Latino",
     country: "Puerto Rico",
     emoji: "🐰",
     color: "#eab308",
     description:
-      "El Conejo Malo broke every streaming record and brought Latin music to the global mainstream.",
+      "El Conejo Malo rompió récords de streaming y llevó la música latina al escenario mundial.",
     albums: ["X 100pre", "YHLQMDLG", "El Último Tour del Mundo", "Un Verano Sin Ti"],
     founded: 2016,
   },
@@ -75,11 +75,11 @@ const INITIAL_ARTISTS = [
     id: 7,
     name: "Lana Del Rey",
     genre: "Dream Pop",
-    country: "USA",
+    country: "Estados Unidos",
     emoji: "🌙",
     color: "#7e22ce",
     description:
-      "Cinematic Americana and tragic romanticism. Her music feels like a nostalgic film you've never seen.",
+      "Americana cinematográfica y romanticismo trágico. Su música se siente como una película nostálgica que nunca has visto.",
     albums: [
       "Born to Die",
       "Ultraviolence",
@@ -92,16 +92,16 @@ const INITIAL_ARTISTS = [
     id: 8,
     name: "Tyler, the Creator",
     genre: "Neo Soul / Hip-Hop",
-    country: "USA",
+    country: "Estados Unidos",
     emoji: "🌺",
     color: "#ea580c",
     description:
-      "Creative visionary who reinvented himself album by album. From shock rap to lush jazz-infused soul.",
+      "Visionario creativo que se reinventó álbum tras álbum. Pasó del shock rap a un soul con influencias de jazz.",
     albums: ["Goblin", "Wolf", "Flower Boy", "Igor", "Call Me If You Get Lost"],
     founded: 2007,
   },
 ];
 
-export const GENRES = ["All", ...new Set(INITIAL_ARTISTS.map((a) => a.genre))];
+export const GENRES = ["Todos", ...new Set(INITIAL_ARTISTS.map((a) => a.genre))];
 
 export default INITIAL_ARTISTS;

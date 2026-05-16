@@ -72,7 +72,7 @@ function ArtistCard({ artist, onSelect, onDelete, isUserAdded }) {
 
       {/* País y año */}
       <p style={{ margin: 0, fontSize: "12px", color: "#94a3b8" }}>
-        🌍 {artist.country} · desde {artist.founded}
+        {artist.country} · desde {artist.founded}
       </p>
 
       {/* Descripción con recorte */}
